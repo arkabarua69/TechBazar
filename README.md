@@ -1,140 +1,109 @@
- <div align="center">
-
-🛒 GeForce HuB
-
-GAMING • GADGETS • TECHNOLOGY
-
-POWER YOUR SETUP. UPGRADE YOUR EXPERIENCE.
-
-A modern e-commerce destination for gaming gadgets, computer components, electronics and technology accessories.
-
-<br/>
-<a href="https://www.nrxtopup.shop">
-  <img src="https://img.shields.io/badge/VISIT%20STORE-GeForce%20HuB-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Store"/>
-</a>
-<a href="https://github.com/arkabarua69">
-  <img src="https://img.shields.io/badge/DEVELOPER-MAC%20GUNJON-181717?style=for-the-badge&logo=github&logoColor=white" alt="Developer"/>
-</a>
-</div>
-
-⸻
-
-📌 ABOUT THE PROJECT
-
-GeForce HuB is an e-commerce platform focused on gaming products, computer hardware, electronics and technology accessories.
-
-Our vision is to create a convenient and modern shopping experience where customers can discover technology products and upgrade their setups.
-
-✨ PLATFORM HIGHLIGHTS
-
-<table>
-<tr>
-<td width="50%">
-
-🛍️ Online Shopping
-
-Explore gaming and technology products.
-
-</td>
-<td width="50%">
-
-💻 Product Collection
-
-Discover computer components and gadgets.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-🔍 Product Discovery
-
-Browse and explore available products.
-
-</td>
-<td width="50%">
-
-📱 Responsive Experience
-
-Designed with different devices in mind.
-
-</td>
-</tr>
-</table>
-
-🎮 PRODUCT CATEGORIES
-
 <div align="center">
 
-Category	Products
-🎮	Gaming Gadgets
-🖥️	Computer Components
-🎨	Graphics Cards
-⌨️	Keyboards & Mouse
-🎧	Headphones & Accessories
-💻	Technology Products
+<h1>GEFORCE HUB</h1>
 
-</div>
+<h3>Gaming &nbsp;•&nbsp; Gadgets &nbsp;•&nbsp; Technology</h3>
 
-🌐 LIVE WEBSITE
+<p><b>Power Your Setup. Upgrade Your Experience.</b></p>
 
-<div align="center">
-
-GEForce HuB — ONLINE STORE
+<p>
+A modern e-commerce platform delivering premium gaming gear, high-performance computer components, and the latest technology accessories.
+</p>
 
 <a href="https://www.nrxtopup.shop">
-  <img src="https://img.shields.io/badge/OPEN%20WEBSITE-nrxtopup.shop-00C853?style=for-the-badge" alt="Open Website"/>
+  <img src="https://img.shields.io/badge/Visit%20Store-nrxtopup.shop-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Store"/>
 </a>
-<br/>
-
-Website: https://www.nrxtopup.shop
-
-</div>
-
-🧑‍💻 DEVELOPER
-
-<div align="center">
-
-Mac GunJon
-
-FULL-STACK DEVELOPER | PYTHON DEVELOPER | AUTOMATION SPECIALIST
-
-Building modern web applications, automation systems, bots and technology solutions.
+<a href="https://macgunjon.vercel.app">
+  <img src="https://img.shields.io/badge/Developer-Mac%20GunJon-181717?style=for-the-badge&logo=github&logoColor=white" alt="Developer"/>
+</a>
 
 </div>
 
-🛠️ TECHNICAL EXPERTISE
+---
+
+# Overview
+
+GeForce HuB is a dedicated online marketplace for gamers, PC builders, and technology enthusiasts. The platform brings a carefully curated range of gaming peripherals, hardware components, and electronics together in one place, providing a fast, reliable, and seamless shopping experience across all devices.
+
+Our goal is to make it simple for customers to discover quality technology products and build the setup they want, with confidence.
+
+---
+
+# Key Features
+
+| Feature | Description |
+|---|---|
+| **Seamless Online Shopping** | Browse and purchase gaming and technology products with a smooth checkout experience |
+| **Curated Product Range** | A focused selection of computer components, peripherals, and accessories |
+| **Intuitive Product Discovery** | Clean navigation and category browsing to find the right product quickly |
+| **Fully Responsive Design** | Optimized for desktop, tablet, and mobile devices |
+
+---
+
+# Product Categories
+
+| Category | Products |
+|---|---|
+| **Gaming Gadgets** | Controllers, gaming accessories, and add-ons |
+| **Computer Components** | Essential PC hardware and parts |
+| **Graphics Cards** | High-performance GPUs for gaming and creative workloads |
+| **Keyboards & Mice** | Mechanical, wireless, and gaming peripherals |
+| **Audio** | Headphones, headsets, and audio accessories |
+| **Technology Products** | Electronics and everyday tech essentials |
+
+---
+
+# Live Website
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,express,mongodb,mysql,django,git,github" alt="Developer Skills"/>
+
+### [www.nrxtopup.shop](https://www.nrxtopup.shop)
+
 </div>
 
-Developer skillset shown above; this is not a verified declaration of GeForce HuB’s production technology stack.
+---
 
-🤝 CONNECT WITH DEVELOPER
+# Tech Stack
+
+> Replace the placeholders below with the technologies used in production.
+
+- **Frontend:** React / Next.js
+- **Backend:** Django / Node.js
+- **Database:** MySQL / MongoDB
+- **Deployment:** VPS / Docker
+
+---
+
+# Developer
 
 <div align="center">
+
+### Mac GunJon
+
+**Full-Stack Developer &nbsp;|&nbsp; Python Developer &nbsp;|&nbsp; Automation Specialist**
+
+Building modern web applications, automation systems, bots, and technology solutions.
+
 <a href="https://github.com/arkabarua69">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://bd.linkedin.com/in/mac-gunjon">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://www.fiverr.com/gunjon_desinger">
-<img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
+  <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
 </a>
+
 </div>
 
-⸻
+---
 
 <div align="center">
 
-🚀 GeForce HuB
+<h3>GEFORCE HUB</h3>
 
-POWER YOUR SETUP. UPGRADE YOUR EXPERIENCE.
+<b>Power Your Setup. Upgrade Your Experience.</b>
 
-<br/>
-
-Designed & Developed with ❤️ by Mac GunJon
+<sub>Designed & Developed by <a href="https://github.com/arkabarua69">Mac GunJon</a></sub>
 
 </div>
