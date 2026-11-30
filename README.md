@@ -1,67 +1,83 @@
-🛒 GeForce HuB – Gaming & Tech Gadget Store
+🛒 GeForce HuB
 
-Power Your Setup. Upgrade Your Experience.
+Gaming • Gadgets • Computer Accessories
 
-GeForce HuB is an e-commerce platform focused on gaming gadgets, computer components, electronics, and technology accessories.
-
-🌐 Live Website: https://www.nrxtopup.shop
-🏷️ Brand: GeForce HuB
-👨‍💻 Developer: Mac GunJon
+<p align="center">
+  **Power Your Setup. Upgrade Your Experience.** 🚀
+</p>
+<p align="center">
+  A modern e-commerce platform for gaming gadgets, computer components, electronics, and technology accessories.
+</p>
+<p align="center">
+  <a href="https://www.nrxtopup.shop">🌐 Live Website</a> •
+  <a href="https://github.com/arkabarua69">👨‍💻 Developer</a>
+</p>
 
 ⸻
 
-🎯 About The Project
+📌 About The Project
 
-GeForce HuB aims to make it easier for customers to discover and purchase gaming and computer-related products online.
+GeForce HuB is an online gadget store focused on gaming products, computer hardware, and technology accessories.
 
-The platform focuses on a modern shopping experience, product discovery, customer convenience, and professional e-commerce management.
+Our goal is to provide customers with a convenient shopping experience where they can explore technology products and find the right gadgets for their setup.
 
-✨ Key Features
+✨ Store Highlights
 
-* 🛍️ Online Gadget Store
-* 💻 Gaming & Computer Products
-* 🔍 Product Search
-* 📂 Product Categories
-* 🎛️ Product Filtering
-* 🛒 Shopping Cart
-* ❤️ Wishlist
-* 👤 Customer Accounts
-* 📦 Order Management
-* 💳 Payment Integration
-* 🖥️ Admin Dashboard
-* 📱 Responsive User Interface
+Feature	Description
+🛍️ Online Store	Gaming and technology products
+💻 Product Catalog	Computer components and gadgets
+🔍 Product Discovery	Browse and explore products
+📱 Responsive Design	Shopping across devices
+🎮 Gaming Focus	Products for gaming enthusiasts
 
-Feature list to be finalized against the implemented website.
+🖥️ Product Categories
 
-🧰 Technology
+* 🎮 Gaming Gadgets
+* 🖥️ Computer Components
+* 🎨 Graphics Cards
+* ⌨️ Keyboards & Mouse
+* 🎧 Headphones & Accessories
+* 💻 Technology Products
 
-The actual production technology stack will be documented after verification.
+🌐 Live Preview
 
-👨‍💻 Developer
+<p align="center">
+  <a href="https://www.nrxtopup.shop">
+    <img src="https://img.shields.io/badge/Visit-GeForce%20HuB-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit GeForce HuB"/>
+  </a>
+</p>
+
+Website: https://www.nrxtopup.shop
+
+👨‍💻 Developed By
 
 Mac GunJon
-Full-Stack Developer & Automation Specialist
 
-I specialize in:
+Full-Stack Developer | Python Developer | Automation Specialist
 
-* Full-Stack Web Development
-* Python Applications
-* Telegram & Discord Bots
-* API Integration
-* AI Integration
-* Business Automation
-* Database Management
+Passionate about building modern web applications, automation systems, bots, and technology solutions.
 
-🔗 Connect With Me
+🛠️ Development Expertise
 
-* LinkedIn: https://bd.linkedin.com/in/mac-gunjon
-* GitHub: https://github.com/arkabarua69
-* Fiverr: https://www.fiverr.com/gunjon_desinger
+These badges represent developer skills, not a verified list of technologies powering GeForce HuB.
 
-🚀 Project Branding
+🤝 Connect With Me
 
-GeForce HuB
+<p>
+  <a href="https://github.com/arkabarua69">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.fiverr.com/gunjon_desinger">
+    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
+  </a>
+</p>
 
-Power Your Setup. Upgrade Your Experience.
+⸻
 
-Designed and developed by Mac GunJon.
+<p align="center">
+  **GeForce HuB** 🛒
+  <br/>
+  Power Your Setup. Upgrade Your Experience.
+  <br/><br/>
+  Designed & Developed with ❤️ by **Mac GunJon**
+</p>
